@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kevinschouten88-web.github.io/schouten-bouw-website/sitemap.xml

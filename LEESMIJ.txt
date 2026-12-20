@@ -1,0 +1,49 @@
+SCHOUTEN BOUW & ADVIES - WEBSITE
+================================
+
+1. GEGEVENS INVULLEN
+Alles tussen [HAKEN] moet nog worden ingevuld. Gebruik in een teksteditor
+(bijv. VS Code of Notepad++) "Zoeken en vervangen in alle bestanden" en
+vervang steeds de hele tekst inclusief haken:
+
+  [DOMEIN]                     uw domeinnaam zonder https://, bijv. schoutenbouw.nl
+  [PLAATS]                     uw vestigingsplaats
+  [REGIO]                      uw werkgebied, bijv. "West-Brabant"
+  [JOUW NAAM]                  uw naam
+  [TELEFOON]                   telefoonnummer, bijv. 06 12 34 56 78
+  [E-MAIL]                     e-mailadres
+  [STRAAT EN HUISNUMMER]
+  [POSTCODE]
+  [KVK-NUMMER]
+  [AANTAL]                     aantal werkdagen waarbinnen u reageert
+  [DATUM]                      datum privacyverklaring
+  [LINK GOOGLE BEDRIJFSPROFIEL], [LINK LINKEDIN OF INSTAGRAM]
+                               in de onzichtbare bedrijfsgegevens bovenin elke pagina.
+                               Heeft u er (nog) geen? Haal die regel dan weg.
+
+Let op: bij tel: links liefst het nummer zonder spaties, bijv. tel:0612345678.
+De lange teksten in [HOOFDLETTERS] (over u, tarief, privacy) herschrijft u zelf.
+
+2. FOTO'S
+Vervang de bestanden in de map img/ door uw eigen foto's met precies dezelfde naam:
+  hero.jpg (liggend, groot), portret.jpg (staand), advies.jpg, bouw.jpg, begeleiding.jpg
+Houd ze onder 300 kB per foto (bijv. via squoosh.app) zodat de site snel blijft.
+og-image.jpg is het plaatje dat verschijnt als iemand de site deelt.
+
+3. ONLINE (GITHUB PAGES)
+De site staat in de GitHub-repository schouten-bouw-website en wordt automatisch
+gepubliceerd via GitHub Pages. Een wijziging in de repository staat binnen een paar minuten online.
+Eigen domein (bijv. schoutenbouw.nl)? Zet in de repository onder Settings > Pages je domein,
+en maak bij je domeinbeheerder een CNAME-record naar kevinschouten88-web.github.io.
+Vervang daarna overal de github.io-link door je eigen domein (canonical, sitemap.xml, robots.txt, llms.txt).
+Het contactformulier opent het e-mailprogramma van de bezoeker; er is geen formulierdienst nodig.
+
+4. NA LIVEGANG: VINDBAAR WORDEN
+- Google Bedrijfsprofiel aanmaken en verifiëren (business.google.com)
+- Bing Places aanmaken (gebruikt o.a. door ChatGPT)
+- Site aanmelden in Google Search Console en Bing Webmaster Tools, sitemap.xml indienen
+- Overal exact dezelfde naam, adres en telefoonnummer gebruiken
+- Na elke klus om een Google-review vragen en op elke review reageren
+
+Bestanden robots.txt, sitemap.xml en llms.txt helpen zoekmachines en AI-diensten
+de site te begrijpen. Laat ze in de hoofdmap staan.

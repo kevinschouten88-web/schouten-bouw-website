@@ -1,0 +1,20 @@
+# Schouten Bouw & Advies
+
+> Bouwadvies en verbouwing voor nieuwe huiseigenaren in [PLAATS] en omgeving ([REGIO]), Nederland. Eén vakman van advies tot oplevering: [JOUW NAAM].
+
+- Telefoon: [TELEFOON]
+- E-mail: [E-MAIL]
+- Adres: [STRAAT EN HUISNUMMER], [POSTCODE] [PLAATS]
+- KvK: [KVK-NUMMER]
+- Werkgebied: [PLAATS] en omgeving ([REGIO])
+- Opgericht: december 2026
+
+## Diensten
+- [Advies na aankoop](https://kevinschouten88-web.github.io/schouten-bouw-website/diensten.html#advies): opname van de woning, prioriteiten, richtprijzen.
+- [Bouw en constructie](https://kevinschouten88-web.github.io/schouten-bouw-website/diensten.html#bouw): draagmuur doorbreken, aanbouw/uitbouw, dakkapel, renovatie; inclusief constructieberekening en omgevingsvergunning.
+- [Begeleiding en second opinion](https://kevinschouten88-web.github.io/schouten-bouw-website/diensten.html#begeleiding): planning, budget en kwaliteit bewaken bij een andere aannemer.
+
+## Pagina's
+- [Werkwijze en veelgestelde vragen](https://kevinschouten88-web.github.io/schouten-bouw-website/werkwijze.html)
+- [Over ons](https://kevinschouten88-web.github.io/schouten-bouw-website/over-ons.html)
+- [Contact](https://kevinschouten88-web.github.io/schouten-bouw-website/contact.html)
