@@ -10,11 +10,11 @@
 - Opgericht: december 2026
 
 ## Diensten
-- [Advies na aankoop](https://kevinschouten88-web.github.io/schouten-bouw-website/diensten.html#advies): opname van de woning, prioriteiten, richtprijzen.
-- [Bouw en constructie](https://kevinschouten88-web.github.io/schouten-bouw-website/diensten.html#bouw): draagmuur doorbreken, aanbouw/uitbouw, dakkapel, renovatie; inclusief constructieberekening en omgevingsvergunning.
-- [Begeleiding en second opinion](https://kevinschouten88-web.github.io/schouten-bouw-website/diensten.html#begeleiding): planning, budget en kwaliteit bewaken bij een andere aannemer.
+- [Advies na aankoop](https://www.schoutenbouwenadvies.nl/diensten.html#advies): opname van de woning, prioriteiten, richtprijzen.
+- [Bouw en constructie](https://www.schoutenbouwenadvies.nl/diensten.html#bouw): draagmuur doorbreken, aanbouw/uitbouw, dakkapel, renovatie; inclusief constructieberekening en omgevingsvergunning.
+- [Begeleiding en second opinion](https://www.schoutenbouwenadvies.nl/diensten.html#begeleiding): planning, budget en kwaliteit bewaken bij een andere aannemer.
 
 ## Pagina's
-- [Werkwijze en veelgestelde vragen](https://kevinschouten88-web.github.io/schouten-bouw-website/werkwijze.html)
-- [Over ons](https://kevinschouten88-web.github.io/schouten-bouw-website/over-ons.html)
-- [Contact](https://kevinschouten88-web.github.io/schouten-bouw-website/contact.html)
+- [Werkwijze en veelgestelde vragen](https://www.schoutenbouwenadvies.nl/werkwijze.html)
+- [Over ons](https://www.schoutenbouwenadvies.nl/over-ons.html)
+- [Contact](https://www.schoutenbouwenadvies.nl/contact.html)
