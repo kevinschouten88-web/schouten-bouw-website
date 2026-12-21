@@ -1,12 +1,12 @@
 # Schouten Bouw & Advies
 
-> Bouwadvies en verbouwing voor nieuwe huiseigenaren in [PLAATS] en omgeving ([REGIO]), Nederland. Eén vakman van advies tot oplevering: [JOUW NAAM].
+> Bouwadvies en verbouwing voor nieuwe huiseigenaren in Schiedam en omgeving (Zuid-Holland), Nederland. Eén vakman van advies tot oplevering: Kevin Schouten.
 
-- Telefoon: [TELEFOON]
-- E-mail: [E-MAIL]
-- Adres: [STRAAT EN HUISNUMMER], [POSTCODE] [PLAATS]
-- KvK: [KVK-NUMMER]
-- Werkgebied: [PLAATS] en omgeving ([REGIO])
+- Telefoon: 06-53715668
+- E-mail: kevin@schoutenbouwenadvies.nl
+- Vestigingsplaats: Schiedam
+- KvK: 42256414
+- Werkgebied: heel Zuid-Holland, vanuit Schiedam
 - Opgericht: december 2026
 
 ## Diensten
