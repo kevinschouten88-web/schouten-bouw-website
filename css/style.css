@@ -149,6 +149,17 @@ textarea{resize:vertical;min-height:130px}
 .akkoord span{flex:1}
 .akkoord input{width:20px;height:20px;margin-top:2px;flex:none}
 .verborgen{position:absolute;left:-9999px}
+.fotoveld{display:flex;flex-direction:column;gap:8px}
+.fotolabel{font-size:15px;font-weight:600}
+.fotoknop{align-self:flex-start;cursor:pointer;flex-direction:row;position:relative}
+.fotoknop input{position:absolute;width:1px;height:1px;opacity:0;padding:0;border:0}
+.fotoknop span{display:inline-block;padding:12px 18px;border:2px dashed var(--zwart);font-weight:600;background:rgba(255,255,255,.25)}
+.fotoknop:focus-within span{outline:3px solid var(--zwart);outline-offset:2px}
+.fotolijst{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
+.fotolijst li{position:relative}
+.fotolijst img{width:100%;aspect-ratio:1;object-fit:cover;border:2px solid var(--zwart)}
+.fotolijst button{position:absolute;top:4px;right:4px;width:28px;height:28px;border:0;background:var(--zwart);color:#fff;font-size:18px;line-height:1;cursor:pointer}
+.knop:disabled{opacity:.7;cursor:wait}
 .drie{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}
 .drie .nr{font-size:56px;line-height:1;color:var(--oranje)}
 .drie h3{margin:6px 0;font-size:19px}
